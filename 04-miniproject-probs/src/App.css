@@ -1,0 +1,99 @@
+html,body {
+  margin: 0;
+  padding: 0;
+}
+
+.parent {
+  background: linear-gradient(45deg, #403c96, #5d4ee2, #050505);
+  width: 100%;
+  min-height: 100vh;        /* allow container to grow */
+  padding: 15px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;  /* keep cards aligned at top when wrapped */
+  flex-wrap: wrap;          /* <-- enable wrapping to new rows */
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.card {
+  background: rgba(10, 10, 10, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px;
+  height: 400px;
+  width: 300px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: "Arial";
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(17, 31, 229, 0.37);
+  transition: transform 1s ease, box-shadow 1s ease;
+  flex: 0 0 auto; /* prevent shrinking/growing so width stays 300px */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.45);
+}
+
+.top {
+  display: flex;
+  justify-content: center;
+  padding-top: 10px;
+}
+
+.top img {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+}
+
+.centre {
+  display: flex;
+  margin-top: 20px;
+  justify-content: center;
+  flex-direction: column;
+  gap : 1px;
+}
+.centre h2, h4 {
+  color: rgba(255, 255, 255, 0.95);
+  text-align: center;
+  margin: 10px 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.centreText {
+  color: rgba(255, 255, 255, 0.95);
+  text-align: center;
+  margin: 10px 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.bottom {
+  display: flex;
+  justify-content: center;
+}
+
+.bottom button {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0 56px;
+  height: 45px;
+  line-height: 45px;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bottom button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  /* transform: translateY(-1px); */
+}
